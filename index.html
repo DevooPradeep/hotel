@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agoda Style Page</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #440d3c;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .wrapper {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* LOGO */
+    .logo {
+      margin-bottom: 30px;
+    }
+
+    .logo span {
+      font-size: 48px;
+      font-weight: bold;
+
+    }
+
+    .logo span:nth-child(1) {
+      color: red;
+
+    }
+
+    .logo span:nth-child(2) {
+      color: orange;
+
+    }
+
+    .logo span:nth-child(3) {
+      color: green;
+    }
+
+    .logo span:nth-child(4) {
+      color: blue;
+    }
+
+    .logo span:nth-child(5) {
+      color: purple;
+    }
+
+    .logo span:nth-child(2) {
+      margin-right: 40px;
+    }
+
+    .logo span:nth-child(1) {
+      margin-right: 40px;
+    }
+
+    .logo span:nth-child(3) {
+      margin-right: 40px;
+    }
+
+    .logo span:nth-child(4) {
+      margin-right: 40px;
+    }
+
+
+
+
+
+    /* IMAGE CARD */
+    .card {
+
+      width: 85%;
+      max-width: 900px;
+      margin: auto;
+      padding: 1px;
+      border-radius: 60px;
+    }
+
+    .card img {
+      width: 90%;
+      border-radius: 100px;
+      object-fit: cover;
+    }
+
+    /* FOOTER */
+    .footer {
+      margin-top: 25px;
+      color: #ffbaba;
+      font-size: 20px;
+    }
+
+    /* ROOMS */
+    .Bag {
+      transition: all 0.5s ease;
+      background-color: azure;
+      text-align: center;
+      width: 1300px;
+      height: auto;
+      border-radius: 20px;
+      color: rgb(198, 147, 175);
+      gap: 30px;
+      padding: 20px;
+      display: flex;
+      /* THIS is the key */
+      justify-content: space-evenly;
+    }
+
+    .Bag img {
+      width: 350px;
+      border-radius: 30px;
+      height: 300px;
+    }
+
+    .Bag button {
+      width: 300px;
+      height: auto;
+      background-color: darkred;
+      font-size: large;
+      color: #ffbaba;
+      border-radius: 50px;
+    }
+
+    .car {
+      background-color: rgb(49, 1, 62);
+      display: flex;
+      flex-direction: column;
+      /* stack text, image, button */
+      align-items: center;
+      gap: 15px;
+      padding: 20px;
+      border-radius: 20px;
+    }
+
+    .car:hover {
+      background-color: darkmagenta;
+      transform: scale(0.95);
+    }
+
+
+    .Bag:hover {
+      transform: scale(0.9);
+      background-color: violet;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <div class="logo">
+      <span>a</span><span>g</span><span>o</span><span>d</span><span>a</span>
+    </div>
+
+    <div class="card">
+      <img src="logohotel.jpg" alt="Agoda Banner">
+
+    </div>
+
+
+    <div class="Bag">
+      <div class="car">
+        <h2>Delhi</h2>
+        <img src="delhi.jpg" alt="Delhi">
+
+        <button>Book Now</button>
+      </div>
+
+      <div class="car">
+        <h2>Mumbai</h2>
+        <img src="mumbai.jpg" alt="Mumbai">
+
+        <button>Book Now</button>
+      </div>
+      <div class="car">
+        <h2>Chennai</h2>
+        <img src="chennai.jpg" alt="Chennai">
+
+        <button>Book Now</button>
+      </div>
+    </div>
+
+
+    <div class="footer">
+      <a href="https://devoopradeep.github.io/404-page/" target="_blank">
+        book@agoda.in
+      </a>
+    </div>
+
+
+  </div>
+
+</body>
+
+</html>
